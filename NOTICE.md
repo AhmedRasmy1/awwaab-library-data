@@ -16,7 +16,7 @@ supplied.
 | `riyad.json.gz` | Riyad al-Salihin, 1,896 hadiths, 20 chapters | HadithsJSONFormat (sunnah.com) | MIT |
 | `nawawi.json` (app bundle) | The Forty Hadith of al-Nawawi, 42 hadiths | fawazahmed0/hadith-api | The Unlicense |
 | `seerah_ibn_hisham.json` (app bundle) | 15 eras of Ibn Hisham's Sira | OpenITI | CC BY-NC-SA 4.0 (digital edition) |
-| `tafsir/saadi.json` | Tafsir As-Saadi, 6,236 ayahs (Arabic) | QUL / QuranEnc (arabic_saadi) | QuranEnc terms |
+| `tafsir/saadi.json.gz.b64` | Tafsir As-Saadi, 6,236 ayahs (Arabic) | QUL / QuranEnc (arabic_saadi) | QuranEnc terms |
 | `tafsir/saheeh.json` | Saheeh International, 6,236 ayahs (English) | QUL / QuranEnc (english_saheeh) | QuranEnc terms |
 
 ---
@@ -140,8 +140,22 @@ https://qul.tarteel.ai/resources/translation/saheeh-international?tab=licence
 > https://quranenc.com/en/browse/english_saheeh, via QUL.
 
 **Changes made to produce these packs:** no text was modified, added or
-deleted. Saadi's grouped passages were expanded mechanically so every ayah
-key carries its group's exact shared text; its HTML formatting tags
+deleted. Saadi's grouped passages keep the source's grouping in
+dedup-pointer form, published as base64 text over gzip
+(`"format": "dedup-pointer+gzip+base64"` in `tafsir/manifest.json`,
+file `tafsir/saadi.json.gz.b64`): each shared text is stored once at its group
+head as `{"text": ...}` and member ayahs carry a pointer string naming
+the head's key, instead of repeating the full text at every ayah;
+resolving every pointer was verified to give exactly the same text per
+ayah as the fully expanded form (6,236/6,236). The gzip layer (level 9)
+wraps that dedup-pointer JSON unchanged, and a standard base64 layer
+(single line, no wraps) wraps the gzip stream because the publishing
+channel is text-only — base64-decoding then decompressing returns the
+JSON byte for byte, and neither layer changes any text.
+`tafsir/manifest.json`'s `sha256`/`bytes` describe the `.b64` file
+itself (what the app downloads and verifies before decoding), its
+`gzipSha256`/`gzipBytes` describe the gzip stream inside, and its
+`decompressedSha256`/`decompressedBytes` describe the JSON inside that. Its HTML formatting tags
 (`<span>`, `<div>`, `<p>`) were converted to plain text (spans inline,
 divs/paragraphs as paragraph breaks, whitespace collapsed), with the word
 sequence of every entry verified identical before and after. Saheeh

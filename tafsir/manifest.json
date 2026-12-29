@@ -2,7 +2,8 @@
   "packs": [
     {
       "id": "saadi",
-      "file": "tafsir/saadi.json",
+      "file": "tafsir/saadi.json.gz.b64",
+      "format": "dedup-pointer+gzip+base64",
       "name": "Tafsir As-Saadi (Arabic)",
       "attribution": "Tafsir al-Sa'di by Abd al-Rahman ibn Nasir al-Sa'di",
       "qulSlug": "tafsir-as-saadi-arabic",
@@ -10,13 +11,17 @@
       "updatedAt": "2026-12-28T09:53:05Z",
       "version": "2026-12-28+md5:befce71704d26dfa8159c10a43aca880",
       "originalMd5": "befce71704d26dfa8159c10a43aca880",
-      "sha256": "4149213f8fda1de15958076b3a5d42801ae530b004944282849c0ca3cbcd8769",
-      "bytes": 38721197,
+      "sha256": "897b75bb685b11f6e0df45494060ba72590a8666f8bd3fff82c23e387f083f53",
+      "bytes": 2188424,
+      "gzipSha256": "9f78de362e1b75d2a665f18042fc75d468ffea36edbea72a4bfeefe49299d406",
+      "gzipBytes": 1641317,
+      "decompressedSha256": "251b1ec466f3bcce5b0e9fd01b837a5d08571795830c07c19c4f0ebaa385fd23",
+      "decompressedBytes": 5657816,
       "ayahs": 6236,
       "licence": "QuranEnc terms",
       "licenceUrl": "https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence",
       "sourceUrl": "https://quranenc.com/en/browse/arabic_saadi",
-      "published": false
+      "published": true
     },
     {
       "id": "saheeh",
