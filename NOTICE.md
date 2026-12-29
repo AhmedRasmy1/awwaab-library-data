@@ -17,7 +17,6 @@ supplied.
 | `nawawi.json` (app bundle) | The Forty Hadith of al-Nawawi, 42 hadiths | fawazahmed0/hadith-api | The Unlicense |
 | `seerah_ibn_hisham.json` (app bundle) | 15 eras of Ibn Hisham's Sira | OpenITI | CC BY-NC-SA 4.0 (digital edition) |
 | `tafsir/saadi.json.gz.b64` | Tafsir As-Saadi, 6,236 ayahs (Arabic) | QUL / QuranEnc (arabic_saadi) | QuranEnc terms |
-| `tafsir/saheeh.json` | Saheeh International, 6,236 ayahs (English) | QUL / QuranEnc (english_saheeh) | QuranEnc terms |
 
 ---
 
@@ -114,30 +113,26 @@ passages across 15 eras, and truncated over-long passages at a sentence boundary
 cut with "…". Era titles, subtitles, dates and tags are our editorial framing, not text from
 the source.
 
-## 5. Tafsir and translation packs (`tafsir/`)
+## 5. Tafsir pack (`tafsir/`)
 
 **Source:** Quranic Universal Library (QUL, Tarteel) — https://qul.tarteel.ai —
-resources `tafsir-as-saadi-arabic` (JSON file id 797, updated 2026-12-28,
-original MD5 `befce71704d26dfa8159c10a43aca880`) and `saheeh-international`
-(simple JSON file id 463, updated 2026-08-18, original MD5
-`6c473320646e633e29c222bb13746390`). QUL exposes no version number for these
-resources, so each pack records its version as the QUL file's update date plus
-the original file MD5 (see `tafsir/manifest.json`); packs will be updated when
-QUL publishes a newer file.
+resource `tafsir-as-saadi-arabic` (JSON file id 797, updated 2026-12-28,
+original MD5 `befce71704d26dfa8159c10a43aca880`). QUL exposes no version
+number for this resource, so the pack records its version as the QUL
+file's update date plus the original file MD5 (see
+`tafsir/manifest.json`); the pack will be updated when QUL publishes a
+newer file. Saheeh International was offered briefly and retired on
+2026-12-29; it is no longer listed or used by the app.
 
 **Licence:** **QuranEnc terms** — the content may be downloaded, republished
 and integrated into apps while preserving the original text and clearly citing
 the source. Full terms:
-https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence and
-https://qul.tarteel.ai/resources/translation/saheeh-international?tab=licence
+https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence
 
 **Required attribution:**
 > Tafsir al-Sa'di by Abd al-Rahman ibn Nasir al-Sa'di — source:
 > https://quranenc.com/en/browse/arabic_saadi
 > (Taysir al-Karim al-Rahman fi Tafsir Kalam al-Mannan), via QUL.
->
-> English translation by Noor International Center — source:
-> https://quranenc.com/en/browse/english_saheeh, via QUL.
 
 **Changes made to produce these packs:** no text was modified, added or
 deleted. Saadi's grouped passages keep the source's grouping in
@@ -158,8 +153,8 @@ itself (what the app downloads and verifies before decoding), its
 `decompressedSha256`/`decompressedBytes` describe the JSON inside that. Its HTML formatting tags
 (`<span>`, `<div>`, `<p>`) were converted to plain text (spans inline,
 divs/paragraphs as paragraph breaks, whitespace collapsed), with the word
-sequence of every entry verified identical before and after. Saheeh
-International text is carried verbatim. See `tafsir/README.md`.
+sequence of every entry verified identical before and after. See
+`tafsir/README.md`.
 
 ---
 

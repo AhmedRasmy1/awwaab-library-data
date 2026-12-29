@@ -22,24 +22,6 @@
       "licenceUrl": "https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence",
       "sourceUrl": "https://quranenc.com/en/browse/arabic_saadi",
       "published": true
-    },
-    {
-      "id": "saheeh",
-      "file": "tafsir/saheeh.json",
-      "name": "Saheeh International",
-      "attribution": "English translation by Noor International Center",
-      "qulSlug": "saheeh-international",
-      "qulFileId": 463,
-      "updatedAt": "2026-08-18T12:07:07Z",
-      "version": "2026-08-18+md5:6c473320646e633e29c222bb13746390",
-      "originalMd5": "6c473320646e633e29c222bb13746390",
-      "sha256": "e2f9065bc9a8bcb519a9a0ba986fec80e6a909a53b12109932b61e751b4c14f9",
-      "bytes": 947315,
-      "ayahs": 6236,
-      "licence": "QuranEnc terms",
-      "licenceUrl": "https://qul.tarteel.ai/resources/translation/saheeh-international?tab=licence",
-      "sourceUrl": "https://quranenc.com/en/browse/english_saheeh",
-      "published": true
     }
   ]
 }
