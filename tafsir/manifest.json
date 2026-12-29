@@ -1,0 +1,40 @@
+{
+  "packs": [
+    {
+      "id": "saadi",
+      "file": "tafsir/saadi.json",
+      "name": "Tafsir As-Saadi (Arabic)",
+      "attribution": "Tafsir al-Sa'di by Abd al-Rahman ibn Nasir al-Sa'di",
+      "qulSlug": "tafsir-as-saadi-arabic",
+      "qulFileId": 797,
+      "updatedAt": "2026-12-28T09:53:05Z",
+      "version": "2026-12-28+md5:befce71704d26dfa8159c10a43aca880",
+      "originalMd5": "befce71704d26dfa8159c10a43aca880",
+      "sha256": "4149213f8fda1de15958076b3a5d42801ae530b004944282849c0ca3cbcd8769",
+      "bytes": 38721197,
+      "ayahs": 6236,
+      "licence": "QuranEnc terms",
+      "licenceUrl": "https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence",
+      "sourceUrl": "https://quranenc.com/en/browse/arabic_saadi",
+      "published": false
+    },
+    {
+      "id": "saheeh",
+      "file": "tafsir/saheeh.json",
+      "name": "Saheeh International",
+      "attribution": "English translation by Noor International Center",
+      "qulSlug": "saheeh-international",
+      "qulFileId": 463,
+      "updatedAt": "2026-08-18T12:07:07Z",
+      "version": "2026-08-18+md5:6c473320646e633e29c222bb13746390",
+      "originalMd5": "6c473320646e633e29c222bb13746390",
+      "sha256": "e2f9065bc9a8bcb519a9a0ba986fec80e6a909a53b12109932b61e751b4c14f9",
+      "bytes": 947315,
+      "ayahs": 6236,
+      "licence": "QuranEnc terms",
+      "licenceUrl": "https://qul.tarteel.ai/resources/translation/saheeh-international?tab=licence",
+      "sourceUrl": "https://quranenc.com/en/browse/english_saheeh",
+      "published": true
+    }
+  ]
+}
